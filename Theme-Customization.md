@@ -1,0 +1,1 @@
+All customization is handled through WordPress's built in Theme Customizer, to allow for the feeling of real-time design-build workflows.
