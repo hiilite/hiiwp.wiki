@@ -1,0 +1,1 @@
+The AMP Slideshow carousel is used to replace any traditional slideshow plugin with a fully amp compatible slider that can then have any text content overlaid using the same Visual Composer editor.
