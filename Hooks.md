@@ -1,0 +1,1 @@
+This page will list all hooks available in the HiiWP theme
